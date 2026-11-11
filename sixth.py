@@ -39,7 +39,7 @@ if __name__ == "__main__":
         print(hrefs)
     # osetrete potencialni chyby pomoci vetve except
     except IndexError:
-        print("Chyba: nebyla zadana url, spust program takto: python sixth.py https://www.jcu.cz")
+        print("Chyba: nebyla zadana url, spust program takto: python sixth.py https://www.python.org")
     except requests.exceptions.RequestException as e:
         print(f"Stranku se nepodarilo stahnout: {e}")
     except Exception as e:
